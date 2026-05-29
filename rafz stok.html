@@ -1,0 +1,1313 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>RAFZ STORE</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Poppins',sans-serif;
+  -webkit-tap-highlight-color:transparent;
+}
+
+body{
+
+  background:
+  linear-gradient(
+  rgba(8,10,20,0.78),
+  rgba(10,12,25,0.82)
+  ),
+  url('https://files.catbox.moe/fin9o6.jpg');
+
+  background-size:cover;
+  background-position:center;
+  background-attachment:fixed;
+
+  min-height:100vh;
+  overflow-x:hidden;
+
+  color:white;
+}
+
+/* GLOW */
+
+.glow-bg{
+  position:fixed;
+  inset:0;
+  overflow:hidden;
+  z-index:-3;
+}
+
+.glow{
+  position:absolute;
+  border-radius:50%;
+  filter:blur(70px);
+  opacity:0.16;
+
+  animation:
+  moveGlow 20s ease-in-out infinite alternate;
+}
+
+.glow:nth-child(1){
+  width:320px;
+  height:320px;
+  background:#7c3aed;
+  top:-80px;
+  left:-50px;
+}
+
+.glow:nth-child(2){
+  width:280px;
+  height:280px;
+  background:#2563eb;
+  bottom:-80px;
+  right:-50px;
+}
+
+.glow:nth-child(3){
+  width:220px;
+  height:220px;
+  background:#9333ea;
+  top:40%;
+  left:45%;
+}
+
+@keyframes moveGlow{
+
+  0%{
+    transform:translate(0,0);
+  }
+
+  100%{
+    transform:translate(30px,40px);
+  }
+
+}
+
+/* PARTICLES */
+
+.particles span{
+
+  position:fixed;
+
+  width:3px;
+  height:3px;
+
+  background:white;
+
+  border-radius:50%;
+
+  opacity:0.2;
+
+  animation:
+  particleFloat 12s linear infinite;
+}
+
+.particles span:nth-child(1){
+  left:10%;
+  top:20%;
+}
+
+.particles span:nth-child(2){
+  left:40%;
+  top:60%;
+  animation-delay:2s;
+}
+
+.particles span:nth-child(3){
+  left:70%;
+  top:30%;
+  animation-delay:4s;
+}
+
+.particles span:nth-child(4){
+  left:85%;
+  top:80%;
+  animation-delay:1s;
+}
+
+.particles span:nth-child(5){
+  left:25%;
+  top:75%;
+  animation-delay:3s;
+}
+
+@keyframes particleFloat{
+
+  0%{
+    transform:translateY(0);
+  }
+
+  50%{
+    transform:translateY(-12px);
+  }
+
+  100%{
+    transform:translateY(0);
+  }
+
+}
+
+/* MARQUEE */
+
+.marquee{
+
+  width:100%;
+  overflow:hidden;
+
+  background:
+  linear-gradient(
+  90deg,
+  rgba(124,58,237,0.35),
+  rgba(37,99,235,0.35)
+  );
+
+  padding:12px 0;
+}
+
+.marquee-track{
+
+  display:flex;
+  width:max-content;
+
+  animation:
+  marquee 28s linear infinite;
+}
+
+.marquee span{
+
+  font-size:15px;
+  font-weight:700;
+
+  margin-right:80px;
+}
+
+@keyframes marquee{
+
+  from{
+    transform:translateX(0);
+  }
+
+  to{
+    transform:translateX(-50%);
+  }
+
+}
+
+/* NAVBAR */
+
+.navbar{
+
+  width:100%;
+
+  padding:22px 7%;
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+
+  background:
+  rgba(0,0,0,0.18);
+
+  backdrop-filter:blur(10px);
+
+  position:sticky;
+  top:0;
+
+  z-index:999;
+}
+
+.logo{
+
+  font-size:34px;
+  font-weight:900;
+
+  background:
+  linear-gradient(
+  45deg,
+  #fff,
+  #c084fc,
+  #60a5fa
+  );
+
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+}
+
+.admin-btn{
+
+  border:none;
+
+  padding:14px 22px;
+
+  border-radius:16px;
+
+  background:
+  linear-gradient(
+  45deg,
+  #7c3aed,
+  #2563eb
+  );
+
+  color:white;
+
+  font-weight:700;
+
+  cursor:pointer;
+
+  transition:0.2s;
+}
+
+.admin-btn:hover{
+  transform:translateY(-2px);
+}
+
+/* HERO */
+
+.hero{
+  padding:100px 7% 70px;
+  text-align:center;
+}
+
+.hero h1{
+
+  font-size:68px;
+  line-height:1;
+
+  font-weight:900;
+
+  margin-bottom:18px;
+
+  background:
+  linear-gradient(
+  45deg,
+  #fff,
+  #c084fc,
+  #60a5fa
+  );
+
+  background-size:300% 300%;
+
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+
+  animation:
+  gradientMove 8s linear infinite;
+}
+
+.hero p{
+  color:#d1d5db;
+  letter-spacing:2px;
+}
+
+@keyframes gradientMove{
+
+  0%{
+    background-position:0% 50%;
+  }
+
+  50%{
+    background-position:100% 50%;
+  }
+
+  100%{
+    background-position:0% 50%;
+  }
+
+}
+
+/* GRID */
+
+.section-title{
+  padding:20px 7%;
+  font-size:34px;
+  font-weight:900;
+}
+
+.grid{
+
+  padding:0 7% 80px;
+
+  display:grid;
+
+  grid-template-columns:
+  repeat(auto-fit,minmax(320px,1fr));
+
+  gap:30px;
+}
+
+/* CARD */
+
+.card{
+
+  position:relative;
+
+  border-radius:28px;
+  overflow:hidden;
+
+  background:
+  rgba(15,20,35,0.55);
+
+  backdrop-filter:blur(10px);
+
+  border:
+  1px solid rgba(255,255,255,0.08);
+
+  transition:0.25s;
+}
+
+.card:hover{
+
+  transform:
+  translateY(-6px);
+
+  box-shadow:
+  0 12px 30px rgba(0,0,0,0.32);
+}
+
+.card img{
+
+  width:100%;
+  height:250px;
+
+  object-fit:cover;
+
+  transition:0.3s;
+
+  cursor:pointer;
+}
+
+.card:hover img{
+  transform:scale(1.04);
+}
+
+.content{
+  padding:22px;
+}
+
+.status{
+
+  display:inline-block;
+
+  padding:8px 15px;
+
+  border-radius:999px;
+
+  font-size:13px;
+  font-weight:700;
+
+  margin-bottom:15px;
+}
+
+.available{
+  background:#22c55e;
+}
+
+.sold{
+  background:#4b5563;
+}
+
+.title{
+  font-size:28px;
+  font-weight:800;
+  margin-bottom:10px;
+}
+
+.spec{
+  color:#d1d5db;
+  line-height:1.7;
+  margin-bottom:18px;
+}
+
+.price{
+  font-size:34px;
+  font-weight:900;
+  color:#c084fc;
+  margin-bottom:20px;
+}
+
+/* BUTTON */
+
+.minat-btn,
+.sold-btn{
+
+  width:100%;
+
+  padding:15px;
+
+  border:none;
+
+  border-radius:16px;
+
+  font-weight:800;
+
+  font-size:15px;
+}
+
+.minat-btn{
+
+  background:
+  linear-gradient(
+  45deg,
+  #7c3aed,
+  #2563eb
+  );
+
+  color:white;
+
+  cursor:pointer;
+}
+
+.sold-btn{
+
+  background:#374151;
+  color:#d1d5db;
+
+  cursor:not-allowed;
+}
+
+/* TITIK TIGA */
+
+.menu-btn{
+
+  position:absolute;
+
+  top:14px;
+  right:14px;
+
+  width:42px;
+  height:42px;
+
+  border-radius:14px;
+
+  background:
+  rgba(0,0,0,0.45);
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  cursor:pointer;
+
+  z-index:10;
+
+  font-size:24px;
+
+  transition:0.2s;
+}
+
+.menu-btn:hover{
+
+  transform:rotate(90deg);
+
+  background:
+  rgba(124,58,237,0.45);
+}
+
+/* DROPDOWN */
+
+.dropdown{
+
+  position:absolute;
+
+  top:62px;
+  right:14px;
+
+  width:220px;
+
+  background:#111827;
+
+  border-radius:18px;
+
+  padding:16px;
+
+  display:none;
+
+  z-index:30;
+
+  border:
+  1px solid rgba(255,255,255,0.08);
+}
+
+.warning-text{
+
+  font-size:13px;
+
+  color:#fb7185;
+
+  margin-bottom:12px;
+}
+
+/* MODAL */
+
+.modal{
+
+  position:fixed;
+  inset:0;
+
+  background:rgba(0,0,0,0.72);
+
+  display:none;
+  justify-content:center;
+  align-items:center;
+
+  z-index:9999;
+
+  padding:20px;
+}
+
+.modal-box{
+
+  width:100%;
+  max-width:430px;
+
+  background:#111827;
+
+  padding:25px;
+
+  border-radius:24px;
+}
+
+.modal-box h2{
+  margin-bottom:18px;
+}
+
+.modal-box input,
+.modal-box textarea,
+.modal-box select{
+
+  width:100%;
+
+  padding:14px;
+
+  margin-bottom:12px;
+
+  border:none;
+
+  border-radius:14px;
+
+  background:#1f2937;
+
+  color:white;
+}
+
+.modal-box button{
+
+  width:100%;
+
+  padding:14px;
+
+  border:none;
+
+  border-radius:14px;
+
+  background:
+  linear-gradient(
+  45deg,
+  #7c3aed,
+  #2563eb
+  );
+
+  color:white;
+
+  font-weight:700;
+
+  cursor:pointer;
+
+  margin-top:5px;
+}
+
+.close{
+  background:#ef4444 !important;
+}
+
+/* IMAGE VIEW */
+
+.image-view{
+
+  position:fixed;
+  inset:0;
+
+  background:
+  rgba(0,0,0,0.92);
+
+  display:none;
+
+  justify-content:center;
+  align-items:center;
+
+  z-index:999999;
+}
+
+.image-view img{
+
+  max-width:90%;
+  max-height:90%;
+
+  border-radius:20px;
+
+  animation:
+  zoomIn .25s ease;
+}
+
+.close-image{
+
+  position:absolute;
+
+  top:20px;
+  right:30px;
+
+  font-size:40px;
+
+  color:white;
+
+  cursor:pointer;
+}
+
+@keyframes zoomIn{
+
+  from{
+
+    opacity:0;
+
+    transform:scale(.8);
+  }
+
+  to{
+
+    opacity:1;
+
+    transform:scale(1);
+  }
+
+}
+
+/* ALERT */
+
+.alert{
+
+  position:fixed;
+  top:24px;
+  right:24px;
+
+  min-width:300px;
+
+  padding:16px 18px;
+
+  border-radius:22px;
+
+  color:white;
+
+  z-index:999999;
+
+  backdrop-filter:blur(18px);
+
+  border:
+  1px solid rgba(255,255,255,0.08);
+
+  box-shadow:
+  0 15px 45px rgba(0,0,0,0.35);
+
+  animation:
+  notifPop .28s ease;
+
+  transition:.35s ease;
+}
+
+.alert.success{
+
+  background:
+  linear-gradient(
+  45deg,
+  rgba(34,197,94,0.95),
+  rgba(22,163,74,0.95)
+  );
+}
+
+.alert.error{
+
+  background:
+  linear-gradient(
+  45deg,
+  rgba(239,68,68,0.95),
+  rgba(220,38,38,0.95)
+  );
+}
+
+@keyframes notifPop{
+
+  from{
+
+    opacity:0;
+
+    transform:
+    translateY(-15px)
+    scale(.92);
+  }
+
+  to{
+
+    opacity:1;
+
+    transform:
+    translateY(0)
+    scale(1);
+  }
+
+}
+
+@media(max-width:768px){
+
+  .hero h1{
+    font-size:42px;
+  }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="glow-bg">
+  <div class="glow"></div>
+  <div class="glow"></div>
+  <div class="glow"></div>
+</div>
+
+<div class="particles">
+  <span></span>
+  <span></span>
+  <span></span>
+  <span></span>
+  <span></span>
+</div>
+
+<div class="marquee">
+
+  <div class="marquee-track">
+
+    <span>
+      JB RAFZ STORE AMANAH DAN TERPERCAYA • JUAL/BELI AKUN BISA LANGSUNG CHAT 085893006102 🚀
+    </span>
+
+    <span>
+      JB RAFZ STORE AMANAH DAN TERPERCAYA • JUAL/BELI AKUN BISA LANGSUNG CHAT 085893006102 🚀
+    </span>
+
+    <span>
+      JB RAFZ STORE AMANAH DAN TERPERCAYA • JUAL/BELI AKUN BISA LANGSUNG CHAT 085893006102 🚀
+    </span>
+
+  </div>
+
+</div>
+
+<div class="navbar">
+
+  <div class="logo">
+    RAFZ STORE
+  </div>
+
+  <button class="admin-btn" onclick="openLogin()">
+    Admin Login
+  </button>
+
+</div>
+
+<section class="hero">
+
+  <h1>
+    ALL INFO STOK <br>
+    RAFZ STORE <br>
+    REGION BOGOR
+  </h1>
+
+  <p>
+    TRUSTED • FAST RESPON • AMAN
+  </p>
+
+</section>
+
+<h2 class="section-title">
+  Produk
+</h2>
+
+<div class="grid" id="productGrid"></div>
+
+<!-- LOGIN -->
+
+<div class="modal" id="loginModal">
+
+  <div class="modal-box">
+
+    <h2>Admin Login</h2>
+
+    <input type="text" id="username" placeholder="Username">
+
+    <input type="password" id="password" placeholder="Password">
+
+    <button onclick="loginAdmin()">
+      Login
+    </button>
+
+    <button class="close" onclick="closeLogin()">
+      Tutup
+    </button>
+
+  </div>
+
+</div>
+
+<!-- ADMIN -->
+
+<div class="modal" id="adminModal">
+
+  <div class="modal-box">
+
+    <h2>Tambah Produk</h2>
+
+    <input type="text" id="nama" placeholder="Nama Produk">
+
+    <input type="text" id="harga" placeholder="Harga">
+
+    <textarea id="spesifikasi" placeholder="Spesifikasi"></textarea>
+
+    <input type="text" id="gambar" placeholder="Link Gambar">
+
+    <select id="status">
+
+      <option value="available">
+        Belum Sold
+      </option>
+
+      <option value="sold">
+        Sold
+      </option>
+
+    </select>
+
+    <button onclick="tambahProduk()">
+      Post Produk
+    </button>
+
+    <button class="close" onclick="closeAdmin()">
+      Tutup
+    </button>
+
+  </div>
+
+</div>
+
+<!-- IMAGE VIEW -->
+
+<div class="image-view" id="imageView">
+
+  <span class="close-image" onclick="closeImage()">
+    ✕
+  </span>
+
+  <img id="zoomImage" src="">
+
+</div>
+
+<script>
+
+let produk = [];
+
+function showAlert(text,type){
+
+  const notif =
+  document.createElement("div");
+
+  notif.className =
+  "alert " + type;
+
+  notif.innerHTML = `
+
+  <div style="
+    display:flex;
+    align-items:center;
+    gap:12px;
+  ">
+
+    <div style="
+      width:44px;
+      height:44px;
+
+      border-radius:15px;
+
+      background:
+      rgba(255,255,255,0.12);
+
+      display:flex;
+      justify-content:center;
+      align-items:center;
+
+      font-size:20px;
+      font-weight:900;
+    ">
+
+      ${
+        type === "success"
+        ? "✔"
+        : "✖"
+      }
+
+    </div>
+
+    <div>
+
+      <div style="
+        font-size:15px;
+        font-weight:800;
+      ">
+
+        ${
+          type === "success"
+          ? "BERHASIL"
+          : "AKSES DITOLAK"
+        }
+
+      </div>
+
+      <div style="
+        font-size:13px;
+        opacity:0.92;
+      ">
+        ${text}
+      </div>
+
+    </div>
+
+  </div>
+
+  `;
+
+  document.body.appendChild(notif);
+
+  setTimeout(function(){
+
+    notif.style.opacity="0";
+
+    notif.style.transform=
+    "translateY(-12px) scale(.95)";
+
+  },2400);
+
+  setTimeout(function(){
+
+    notif.remove();
+
+  },3000);
+
+}
+
+function openLogin(){
+  document.getElementById(
+    "loginModal"
+  ).style.display = "flex";
+}
+
+function closeLogin(){
+  document.getElementById(
+    "loginModal"
+  ).style.display = "none";
+}
+
+function openAdmin(){
+  document.getElementById(
+    "adminModal"
+  ).style.display = "flex";
+}
+
+function closeAdmin(){
+  document.getElementById(
+    "adminModal"
+  ).style.display = "none";
+}
+
+function loginAdmin(){
+
+  const user =
+  document.getElementById(
+    "username"
+  ).value;
+
+  const pass =
+  document.getElementById(
+    "password"
+  ).value;
+
+  if(
+    user === "rafz" &&
+    pass === "121211"
+  ){
+
+    showAlert(
+      "WELCOME BACK RAFZ 😎",
+      "success"
+    );
+
+    closeLogin();
+
+    setTimeout(function(){
+
+      openAdmin();
+
+    },300);
+
+  }else{
+
+    showAlert(
+      "PASSWORD ATAU USERNAME SALAH 😭",
+      "error"
+    );
+  }
+
+}
+
+function tambahProduk(){
+
+  const nama =
+  document.getElementById(
+    "nama"
+  ).value;
+
+  const harga =
+  document.getElementById(
+    "harga"
+  ).value;
+
+  const spesifikasi =
+  document.getElementById(
+    "spesifikasi"
+  ).value;
+
+  const gambar =
+  document.getElementById(
+    "gambar"
+  ).value;
+
+  const status =
+  document.getElementById(
+    "status"
+  ).value;
+
+  produk.push({
+
+    nama:nama,
+    harga:harga,
+    spesifikasi:spesifikasi,
+    gambar:gambar,
+    status:status
+
+  });
+
+  renderProduk();
+
+  closeAdmin();
+
+  showAlert(
+    "PRODUK BERHASIL DITAMBAHKAN 🚀",
+    "success"
+  );
+
+}
+
+function toggleMenu(index){
+
+  const menu =
+  document.getElementById(
+    `menu-${index}`
+  );
+
+  if(
+    menu.style.display === "block"
+  ){
+
+    menu.style.display = "none";
+
+  }else{
+
+    menu.style.display = "block";
+  }
+
+}
+
+function changeStatus(index){
+
+  const pass =
+  document.getElementById(
+    `admin-pass-${index}`
+  ).value;
+
+  if(pass !== "121211"){
+
+    showAlert(
+      "PASSWORD SALAH 😭",
+      "error"
+    );
+
+    return;
+  }
+
+  if(
+    produk[index].status === "sold"
+  ){
+
+    produk[index].status =
+    "available";
+
+  }else{
+
+    produk[index].status =
+    "sold";
+  }
+
+  renderProduk();
+
+  showAlert(
+    "STATUS BERHASIL DIGANTI 😎",
+    "success"
+  );
+
+}
+
+function openImage(src){
+
+  document.getElementById(
+    "imageView"
+  ).style.display = "flex";
+
+  document.getElementById(
+    "zoomImage"
+  ).src = src;
+}
+
+function closeImage(){
+
+  document.getElementById(
+    "imageView"
+  ).style.display = "none";
+}
+
+function renderProduk(){
+
+  const grid =
+  document.getElementById(
+    "productGrid"
+  );
+
+  grid.innerHTML = "";
+
+  produk.forEach(function(item,index){
+
+    let tombol = "";
+
+    if(item.status === "sold"){
+
+      tombol = `
+      <button class="sold-btn">
+        AKUN SUDAH TERJUAL
+      </button>
+      `;
+
+    }else{
+
+      tombol = `
+      <a href="https://wa.me/6285893006102" target="_blank">
+
+        <button class="minat-btn">
+          MINAT? CHAT ADMIN
+        </button>
+
+      </a>
+      `;
+    }
+
+    grid.innerHTML += `
+
+    <div class="card">
+
+      <div 
+        class="menu-btn"
+        onclick="toggleMenu(${index})"
+      >
+        ⋮
+      </div>
+
+      <div 
+        class="dropdown"
+        id="menu-${index}"
+      >
+
+        <div class="warning-text">
+          KHUSUS ADMIN
+        </div>
+
+        <input 
+          type="password"
+          id="admin-pass-${index}"
+          placeholder="Masukkan Password"
+        >
+
+        <button onclick="changeStatus(${index})">
+          Ubah Sold / Belum
+        </button>
+
+      </div>
+
+      <img 
+        src="${item.gambar}"
+        onclick="openImage('${item.gambar}')"
+      >
+
+      <div class="content">
+
+        <div class="status ${item.status}">
+          ${
+            item.status === "sold"
+            ? "TERJUAL"
+            : "TERSEDIA"
+          }
+        </div>
+
+        <div class="title">
+          ${item.nama}
+        </div>
+
+        <div class="spec">
+          ${item.spesifikasi}
+        </div>
+
+        <div class="price">
+          ${item.harga}
+        </div>
+
+        ${tombol}
+
+      </div>
+
+    </div>
+
+    `;
+
+  });
+
+}
+
+renderProduk();
+
+</script>
+
+</body>
+</html>
